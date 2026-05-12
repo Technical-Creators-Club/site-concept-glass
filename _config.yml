@@ -1,0 +1,6 @@
+title: "Tech Kūrėjai — Glass"
+description: "LT IT Community — Glassmorphism concept"
+baseurl: "/site-concept-glass"
+url: "https://technical-creators-club.github.io"
+markdown: kramdown
+plugins: [jekyll-feed, jekyll-seo-tag]

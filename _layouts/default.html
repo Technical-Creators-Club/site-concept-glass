@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }} | Tech Kūrėjai</title>
+  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
+</head>
+<body>
+  <div class="bg-orbs">
+    <div class="orb orb-cyan"></div>
+    <div class="orb orb-green"></div>
+    <div class="orb orb-purple"></div>
+  </div>
+  <header class="glass-header">
+    <div class="container">
+      <a href="{{ "/" | relative_url }}" class="logo">
+        <span class="logo-emoji">🐼🦫</span>
+        <span class="logo-text">Tech Kūrėjai</span>
+        <span class="logo-sub">LT IT Community</span>
+      </a>
+      <nav>
+        <a href="{{ "/" | relative_url }}">Home</a>
+        <a href="#">Articles</a>
+        <a href="#">Projects</a>
+        <a href="#">Sessions</a>
+        <a href="https://github.com/Technical-Creators-Club" class="nav-cta" target="_blank">Join ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>{{ content }}</main>
+  <footer class="glass-footer">
+    <div class="container">
+      <p>🐼🦫 Tech Kūrėjai · LT IT Community · Built with love in Lithuania</p>
+    </div>
+  </footer>
+</body>
+</html>
